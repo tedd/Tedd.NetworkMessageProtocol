@@ -2,12 +2,13 @@
 
   <PropertyGroup>
     <!--<TargetFrameworks>netstandard2.0</TargetFrameworks>-->
-    <TargetFrameworks>net461;net462;net47;net471;net472;net48;netstandard2.1;netstandard2.1;netcoreapp2.1;netcoreapp2.2;netcoreapp3.0;netcoreapp3.1</TargetFrameworks>
+    <TargetFrameworks>net461;net462;net47;net471;net472;net48;netstandard2.1;netcoreapp2.1;netcoreapp2.2;netcoreapp3.0;netcoreapp3.1</TargetFrameworks>
     <!--<TargetFrameworks>netstandard2.1;netcoreapp2.1;netcoreapp3.0;netcoreapp3.1</TargetFrameworks>-->
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <Authors>Tedd Hansen</Authors>
     <Company>Tedd Hansen</Company>
-    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
     <Description>Simple and fast message based TCP network communication library. BETA</Description>
     <PackageProjectUrl>https://github.com/tedd/Tedd.NetworkMessageProtocol</PackageProjectUrl>
     <RepositoryUrl>https://github.com/tedd/Tedd.NetworkMessageProtocol</RepositoryUrl>
@@ -15,7 +16,7 @@
     <PackageTags>network messaging</PackageTags>
     <Copyright>Tedd Hansen</Copyright>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
-    <Version>1.0.0-beta.1</Version>
+    <Version>1.0.0-beta.4</Version>
     <PackageReleaseNotes>Write Span&lt;T&gt; instead of Memory&lt;T&gt;</PackageReleaseNotes>
     <!--<NullableReferenceTypes>true</NullableReferenceTypes>
     <NullableContextOptions>enable</NullableContextOptions>-->
@@ -45,4 +46,7 @@
     <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="3.0.0" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
 </Project>
